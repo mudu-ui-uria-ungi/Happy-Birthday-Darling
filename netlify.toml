@@ -4,5 +4,5 @@
   command = "npm run build"
 
 [template.environment]
-  NAME = "enter Name of the receiver"
-  PIC = "enter web url of the receiver's image"
+  NAME = "Joy"
+  PIC = "https://github.com/mudu-ui-uria-ungi/Happy-Birthday-Darling/blob/main/src/resources/img/nature.jpg?raw=true"
